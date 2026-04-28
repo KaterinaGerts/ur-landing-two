@@ -1,0 +1,5 @@
+node_modules
+dist
+.env
+strapi/.env
+.DS_Store

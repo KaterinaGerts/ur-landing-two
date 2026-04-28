@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_team_members",
+  "info": {
+    "displayName": "team-member"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "role": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

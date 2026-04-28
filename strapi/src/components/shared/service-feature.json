@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_service_features",
+  "info": {
+    "displayName": "service-feature"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_shared_pricing_plans",
+  "info": {
+    "displayName": "pricing-plan"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "price": {
+      "type": "string",
+      "required": true
+    },
+    "time": {
+      "type": "string",
+      "required": true
+    },
+    "popular": {
+      "type": "boolean",
+      "default": false
+    },
+    "order": {
+      "type": "integer",
+      "default": 0
+    },
+    "features": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.pricing-plan-feature"
+    }
+  }
+}

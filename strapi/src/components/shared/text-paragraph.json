@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_text_paragraphs",
+  "info": {
+    "displayName": "text-paragraph"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true
+    },
+    "order": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}

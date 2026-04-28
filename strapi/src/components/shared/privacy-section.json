@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_privacy_sections",
+  "info": {
+    "displayName": "privacy-section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

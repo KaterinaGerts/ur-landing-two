@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_shared_contact_items",
+  "info": {
+    "displayName": "contact-item"
+  },
+  "options": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "enum": ["phone", "email", "address", "schedule"],
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "line1": {
+      "type": "string",
+      "required": true
+    },
+    "line2": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    },
+    "order": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_shared_about_stats",
+  "info": {
+    "displayName": "about-stat"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

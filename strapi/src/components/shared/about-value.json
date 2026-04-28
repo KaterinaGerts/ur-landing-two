@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_about_values",
+  "info": {
+    "displayName": "about-value"
+  },
+  "options": {},
+  "attributes": {
+    "iconKey": {
+      "type": "enumeration",
+      "enum": ["zap", "target", "users", "award"],
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

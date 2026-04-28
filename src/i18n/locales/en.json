@@ -1,0 +1,726 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "cases": "Cases",
+    "pricing": "Pricing",
+    "about": "About",
+    "blog": "Blog",
+    "contacts": "Contacts",
+    "landing": "Landing Pages",
+    "corporate": "Corporate",
+    "ecommerce": "E-commerce",
+    "complex": "Complex Projects",
+    "wow": "WOW Design",
+    "express": "Express Development",
+    "seo": "SEO Sites"
+  },
+  "header": {
+    "cta": "Get Started"
+  },
+  "hero": {
+    "title": "Web Development of Any Complexity",
+    "subtitle": "From WOW Design to Launch in 1 Day",
+    "description": "Fast. Beautiful. SEO-ready. Turnkey.",
+    "ctaPrimary": "Calculate Cost",
+    "ctaSecondary": "Get Consultation",
+    "badge": "50+ Projects Launched"
+  },
+  "trust": {
+    "title": "Why Trust Us",
+    "projects": "Projects",
+    "projectsDesc": "Successfully launched",
+    "speed": "Speed",
+    "speedDesc": "Launch from 1 day",
+    "seo": "SEO",
+    "seoDesc": "Ready structure",
+    "adaptive": "Adaptive",
+    "adaptiveDesc": "All devices",
+    "support": "Support",
+    "supportDesc": "12 months warranty"
+  },
+  "services": {
+    "title": "What Websites We Build",
+    "subtitle": "From simple landing pages to complex platforms",
+    "landing": {
+      "title": "Landing Pages",
+      "description": "High-converting single-page websites for your business"
+    },
+    "corporate": {
+      "title": "Corporate",
+      "description": "Professional company websites"
+    },
+    "ecommerce": {
+      "title": "E-commerce",
+      "description": "Full-featured online selling platforms"
+    },
+    "media": {
+      "title": "Media Sites",
+      "description": "Content portals and blogs"
+    },
+    "portal": {
+      "title": "Portals",
+      "description": "Complex multifunctional systems"
+    },
+    "crm": {
+      "title": "CRM / SaaS",
+      "description": "Internal systems and services"
+    },
+    "wow": {
+      "title": "WOW Design",
+      "description": "Unique websites with stunning design"
+    },
+    "cta": "Learn More"
+  },
+  "cases": {
+    "title": "Case Studies",
+    "subtitle": "Real projects with measurable results",
+    "case1": {
+      "niche": "Cosmetics",
+      "task": "Create a premium cosmetics e-commerce store",
+      "solution": "Minimalist design, payment systems integration",
+      "time": "14 days",
+      "growth": "Conversion +320%",
+      "cta": "I Want the Same"
+    },
+    "case2": {
+      "niche": "Dentistry",
+      "task": "Develop a clinic website with online booking",
+      "solution": "Modern design, CRM integration, booking form",
+      "time": "10 days",
+      "growth": "Leads +250%",
+      "cta": "I Want the Same"
+    },
+    "case3": {
+      "niche": "Online Courses",
+      "task": "Create an education platform",
+      "solution": "Custom LMS, personal account, video hosting",
+      "time": "21 days",
+      "growth": "Revenue +180%",
+      "cta": "I Want the Same"
+    },
+    "case4": {
+      "niche": "Media Portal",
+      "task": "Develop a news portal",
+      "solution": "High speed loading, SEO optimization, admin panel",
+      "time": "18 days",
+      "growth": "Traffic +400%",
+      "cta": "I Want the Same"
+    },
+    "allCases": "All Cases"
+  },
+  "whyUs": {
+    "title": "Why Us",
+    "subtitle": "What sets UR Dev apart from other studios",
+    "speed": {
+      "title": "Speed from 1 Day",
+      "description": "Launch projects in record time without losing quality"
+    },
+    "complexity": {
+      "title": "Any Complexity",
+      "description": "From simple landing to large-scale platform"
+    },
+    "wow": {
+      "title": "WOW Design",
+      "description": "Create unique impressive interfaces"
+    },
+    "seo": {
+      "title": "SEO from Foundation",
+      "description": "Optimize structure for search engines"
+    },
+    "adaptive": {
+      "title": "Adaptability",
+      "description": "Perfect display on all devices"
+    },
+    "performance": {
+      "title": "High Performance",
+      "description": "Google PageSpeed 90+ for all projects"
+    }
+  },
+  "process": {
+    "title": "Work Process",
+    "subtitle": "Transparent process from idea to launch",
+    "steps": {
+      "1": "Brief",
+      "2": "Analytics",
+      "3": "Prototype",
+      "4": "Design",
+      "5": "Development",
+      "6": "Content",
+      "7": "Testing",
+      "8": "Launch"
+    },
+    "descriptions": {
+      "1": "Study your business, goals and audience",
+      "2": "Analyze competitors and market",
+      "3": "Create structure and wireframes",
+      "4": "Develop unique design",
+      "5": "Program frontend and backend",
+      "6": "Fill with content and texts",
+      "7": "Test on all devices",
+      "8": "Deploy to server"
+    }
+  },
+  "calculator": {
+    "title": "Cost Calculator",
+    "subtitle": "Find out your project cost in 1 minute",
+    "type": {
+      "label": "Site Type",
+      "landing": "Landing Page",
+      "corporate": "Corporate",
+      "ecommerce": "E-commerce",
+      "portal": "Portal / SaaS",
+      "wow": "WOW Design"
+    },
+    "timeline": {
+      "label": "Timeline",
+      "urgent": "Urgent (1-3 days)",
+      "fast": "Fast (1-2 weeks)",
+      "standard": "Standard (2-4 weeks)",
+      "flexible": "Flexible"
+    },
+    "design": {
+      "label": "Need Design?",
+      "template": "Template",
+      "custom": "Custom",
+      "wow": "WOW Design"
+    },
+    "seo": {
+      "label": "SEO Optimization",
+      "yes": "Yes, needed",
+      "no": "No"
+    },
+    "content": {
+      "label": "Content Fill",
+      "yes": "Yes, turnkey",
+      "no": "No, self-managed"
+    },
+    "cta": "Calculate Cost",
+    "result": {
+      "title": "Estimated Cost",
+      "from": "from",
+      "currency": "$",
+      "note": "Exact cost after detailed discussion",
+      "submit": "Get Exact Quote"
+    }
+  },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Answers to popular questions about development",
+    "q1": {
+      "question": "How much does website development cost?",
+      "answer": "Cost depends on project complexity. Landing page — from $500, corporate website — from $1000, e-commerce — from $1500. Exact price calculated after briefing."
+    },
+    "q2": {
+      "question": "Can you build a website in 1 day?",
+      "answer": "Yes, for landing pages and simple corporate sites we have express development. The main thing is to have ready texts and clear requirements."
+    },
+    "q3": {
+      "question": "Do you create unique design?",
+      "answer": "Yes, we create unique design from scratch for each project. We also offer WOW-design with non-standard solutions and animations."
+    },
+    "q4": {
+      "question": "Can you do SEO right away?",
+      "answer": "Yes, we initially design the website with SEO structure: semantic markup, speed optimization, Schema.org microdata."
+    },
+    "q5": {
+      "question": "Is there support after launch?",
+      "answer": "Yes, we provide 12 months warranty support. There are also plans for ongoing website maintenance."
+    }
+  },
+  "finalCta": {
+    "title": "Get a Website That Sells",
+    "subtitle": "Let's discuss your project and offer the best solution",
+    "cta": "Submit Request",
+    "secondary": "Or message us on Telegram"
+  },
+  "footer": {
+    "company": "UR Dev",
+    "tagline": "Next Generation Web Development",
+    "services": "Services",
+    "companyInfo": "Company",
+    "contacts": "Contacts",
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy"
+  },
+  "form": {
+    "name": "Your Name",
+    "phone": "Phone",
+    "telegram": "Telegram",
+    "task": "Task Description",
+    "budget": "Budget",
+    "timeline": "Timeline",
+    "submit": "Submit",
+    "success": "Thank you! We will contact you soon.",
+    "error": "An error occurred. Please try again later."
+  },
+  "common": {
+    "backHome": "Back to home",
+    "task": "Task",
+    "solution": "Solution",
+    "sending": "Sending..."
+  },
+  "seo": {
+    "home": {
+      "title": "UR Dev — Next Generation Web Development",
+      "description": "UR Dev — web development of any complexity. From landing page in 1 day to large-scale platforms. WOW design, SEO, high performance."
+    },
+    "contacts": {
+      "title": "Contacts — UR Dev",
+      "description": "Contact UR Dev. Phone, email, Telegram. Tell us about your project — we will help find the best solution."
+    }
+  },
+  "contactsPage": {
+    "heroSubtitleFallback": "Ready to discuss your project? Leave a request or contact us directly",
+    "submitRequestTitle": "Submit request",
+    "submitRequestSubtitle": "Fill out the form and we will contact you shortly",
+    "telegramFallbackSubtitle": "@urdev",
+    "quickStartTitle": "Quick start",
+    "quickStartSubtitle": "We reply within 15 minutes during working hours",
+    "placeholders": {
+      "name": "John Smith",
+      "telegram": "@username",
+      "task": "Describe your task..."
+    },
+    "fallbackContacts": [
+      {
+        "type": "phone",
+        "title": "Phone",
+        "line1": "+7 (999) 999-99-99"
+      },
+      {
+        "type": "email",
+        "title": "Email",
+        "line1": "hello@urdev.ru"
+      },
+      {
+        "type": "address",
+        "title": "Address",
+        "line1": "Moscow, Russia"
+      }
+    ],
+    "orContactDirectly": "Or contact us directly"
+  },
+  "leadForm": {
+    "submitError": "Could not submit the form. Please try again.",
+    "privacyNote": "By clicking the button, you agree to the processing of personal data",
+    "placeholders": {
+      "name": "John Smith",
+      "telegram": "@username",
+      "task": "Describe your task..."
+    }
+  },
+  "blogPage": {
+    "seoTitle": "Blog — UR Dev",
+    "seoDescription": "UR Dev blog about web development, design, SEO and digital trends. Useful materials for business owners.",
+    "subtitle": "Useful materials about development, design, and website promotion",
+    "read": "Read",
+    "posts": [
+      {
+        "slug": "skolko-stoit-sait",
+        "title": "How Much Does Website Development Cost in 2025?",
+        "excerpt": "A breakdown of website development pricing: what impacts the cost and how to avoid overpaying.",
+        "date": "January 15, 2025",
+        "readTime": "5 min",
+        "tags": [
+          "Pricing",
+          "Education"
+        ]
+      },
+      {
+        "slug": "kak-vybrat-poddryadchika",
+        "title": "How to Choose a Website Development Team",
+        "excerpt": "A checklist for businesses looking for a web team and what to focus on when selecting a studio.",
+        "date": "January 10, 2025",
+        "readTime": "7 min",
+        "tags": [
+          "Selection",
+          "Education"
+        ]
+      },
+      {
+        "slug": "sait-za-1-den",
+        "title": "Website in 1 Day: Is It Real?",
+        "excerpt": "What can actually be launched in 24 hours, what is required, and what trade-offs to expect.",
+        "date": "January 5, 2025",
+        "readTime": "4 min",
+        "tags": [
+          "Speed",
+          "Trends"
+        ]
+      },
+      {
+        "slug": "pochemu-sait-ne-prodaet",
+        "title": "Why Your Website Does Not Sell: 10 Common Mistakes",
+        "excerpt": "We analyze key conversion blockers and share practical recommendations for improvement.",
+        "date": "December 28, 2024",
+        "readTime": "6 min",
+        "tags": [
+          "Conversion",
+          "SEO"
+        ]
+      },
+      {
+        "slug": "wow-design-vs-obychnyi",
+        "title": "WOW Design vs Classic Design: Is It Worth Paying More?",
+        "excerpt": "A comparison of premium visual design and classic approach: when WOW-effect is worth it.",
+        "date": "December 20, 2024",
+        "readTime": "5 min",
+        "tags": [
+          "Design",
+          "Trends"
+        ]
+      }
+    ]
+  },
+  "pricingPage": {
+    "seoTitle": "Pricing — UR Dev",
+    "seoDescription": "Website development pricing at UR Dev. Landing page from $500, corporate from $1000, e-commerce from $1500.",
+    "subtitle": "Transparent pricing without hidden fees",
+    "popular": "Popular",
+    "order": "Order",
+    "customTitle": "Need a custom quote?",
+    "customSubtitle": "Every project is unique. Tell us about your goals and we will prepare an accurate estimate.",
+    "customCta": "Get a quote",
+    "plans": [
+      {
+        "name": "Landing Page",
+        "price": "from $500",
+        "time": "1-5 days",
+        "features": [
+          "Unique design",
+          "Responsive layout",
+          "Lead capture form",
+          "Basic SEO",
+          "1 month support"
+        ],
+        "popular": false
+      },
+      {
+        "name": "Corporate",
+        "price": "from $1000",
+        "time": "7-14 days",
+        "features": [
+          "Unique design",
+          "Up to 10 pages",
+          "CMS",
+          "SEO optimization",
+          "Analytics",
+          "3 months support"
+        ],
+        "popular": true
+      },
+      {
+        "name": "E-commerce",
+        "price": "from $1500",
+        "time": "14-21 days",
+        "features": [
+          "Unique design",
+          "Product catalog",
+          "Cart and checkout",
+          "User account",
+          "SEO optimization",
+          "6 months support"
+        ],
+        "popular": false
+      },
+      {
+        "name": "WOW / Complex",
+        "price": "from $2500",
+        "time": "21-60 days",
+        "features": [
+          "Premium design",
+          "3D and animation",
+          "Custom logic",
+          "API integrations",
+          "Full SEO",
+          "12 months support"
+        ],
+        "popular": false
+      }
+    ]
+  },
+  "casesPage": {
+    "seoTitle": "Case Studies — UR Dev",
+    "seoDescription": "Real projects by UR Dev. E-commerce, corporate websites, portals and SaaS platforms with measurable results.",
+    "cta": "I want a similar website",
+    "items": [
+      {
+        "key": "case1",
+        "image": "/images/case-cosmetics.jpg",
+        "niche": "Cosmetics",
+        "task": "Build a premium cosmetics e-commerce store",
+        "solution": "Minimalist design with payment system integrations",
+        "time": "14 days",
+        "growth": "Conversion +320%",
+        "tags": [
+          "E-commerce",
+          "Premium"
+        ]
+      },
+      {
+        "key": "case2",
+        "image": "/images/case-dental.jpg",
+        "niche": "Dentistry",
+        "task": "Develop a clinic website with online booking",
+        "solution": "Modern design, CRM integration, booking form",
+        "time": "10 days",
+        "growth": "Leads +250%",
+        "tags": [
+          "Corporate",
+          "CRM"
+        ]
+      },
+      {
+        "key": "case3",
+        "image": "/images/case-education.jpg",
+        "niche": "Online Courses",
+        "task": "Create an online education platform",
+        "solution": "Custom LMS, user account area, video hosting",
+        "time": "21 days",
+        "growth": "Revenue +180%",
+        "tags": [
+          "SaaS",
+          "Portal"
+        ]
+      },
+      {
+        "key": "case4",
+        "image": "/images/case-media.jpg",
+        "niche": "Media Portal",
+        "task": "Develop a news portal",
+        "solution": "High loading speed, SEO optimization, admin panel",
+        "time": "18 days",
+        "growth": "Traffic +400%",
+        "tags": [
+          "Media",
+          "SEO"
+        ]
+      }
+    ]
+  },
+  "privacyPage": {
+    "title": "Privacy Policy",
+    "seoTitle": "Privacy Policy — UR Dev",
+    "updated": "Last updated: January 2025",
+    "sections": [
+      {
+        "title": "1. General Provisions",
+        "text": "This privacy policy explains how UR Dev collects, uses, and protects information received from website users. We take your personal data protection seriously and do not share it with third parties without your consent."
+      },
+      {
+        "title": "2. Information We Collect",
+        "text": "We may collect: name and contact details (phone, email, Telegram), details about your project and requirements, and technical data (IP address, browser type, cookies)."
+      },
+      {
+        "title": "3. How We Use Information",
+        "text": "Collected information is used to communicate with you on your request, provide website development services, improve service quality, and send promotional materials (with your consent)."
+      },
+      {
+        "title": "4. Data Protection",
+        "text": "We take necessary measures to protect your personal data from unauthorized access, alteration, or destruction. Data is transmitted via secure channels and stored on protected servers."
+      },
+      {
+        "title": "5. Cookies",
+        "text": "The website uses cookies to improve user experience. You can disable cookies in your browser settings, but this may affect website functionality."
+      },
+      {
+        "title": "6. Contacts",
+        "text": "If you have any questions about this privacy policy, contact us: hello@urdev.ru"
+      }
+    ]
+  },
+  "servicePage": {
+    "notFound": "Service not found",
+    "serviceLabel": "Service",
+    "whatIncluded": "What is included",
+    "price": "Price",
+    "timeline": "Timeline",
+    "order": "Order",
+    "services": {
+      "landing": {
+        "title": "Landing Page Development",
+        "description": "High-converting single-page websites that turn visitors into clients. Perfect for launching products, services, or campaigns.",
+        "iconKey": "layout",
+        "image": "/images/service-landing.jpg",
+        "features": [
+          "Unique sales-driven design",
+          "A/B testing for key elements",
+          "Lead capture forms",
+          "CRM integration",
+          "Analytics and goals",
+          "Responsive on all devices"
+        ],
+        "price": "from $500",
+        "time": "1-5 days"
+      },
+      "corporate": {
+        "title": "Corporate Websites",
+        "description": "Representative websites for companies of any size. Show your expertise, services, and values.",
+        "iconKey": "building2",
+        "image": "/images/service-corporate.jpg",
+        "features": [
+          "Unique design",
+          "Up to 10 pages",
+          "CMS for easy content updates",
+          "SEO optimization",
+          "Service integrations",
+          "Multilingual support"
+        ],
+        "price": "from $1000",
+        "time": "7-14 days"
+      },
+      "ecommerce": {
+        "title": "E-commerce Websites",
+        "description": "Full-featured online sales platforms with catalog, cart, checkout, and customer account.",
+        "iconKey": "shoppingcart",
+        "image": "/images/service-ecommerce.jpg",
+        "features": [
+          "Catalog with filters",
+          "Cart and checkout flow",
+          "Payment system integrations",
+          "Customer account area",
+          "Order management",
+          "Email notifications"
+        ],
+        "price": "from $1500",
+        "time": "14-21 days"
+      },
+      "complex": {
+        "title": "Complex Projects and Portals",
+        "description": "Multifunctional web applications, CRM systems, SaaS products, and corporate portals.",
+        "iconKey": "layers",
+        "image": "/images/service-portal.jpg",
+        "features": [
+          "Custom business logic",
+          "API integrations",
+          "Role-based access",
+          "Real-time updates",
+          "Scalable architecture",
+          "Technical documentation"
+        ],
+        "price": "from $2000",
+        "time": "21-60 days"
+      },
+      "wow": {
+        "title": "WOW Design Websites",
+        "description": "Unique websites with immersive visual experience: 3D elements, non-standard grids, animation, and interactivity.",
+        "iconKey": "sparkles",
+        "image": "/images/wow-design.jpg",
+        "features": [
+          "3D elements and WebGL",
+          "Custom animations",
+          "Non-standard grids",
+          "Interactive elements",
+          "Motion design",
+          "Premium UI"
+        ],
+        "price": "from $2500",
+        "time": "14-30 days"
+      },
+      "express": {
+        "title": "Express Development",
+        "description": "Fast website development from 1 day. For businesses that need to launch quickly without quality loss.",
+        "iconKey": "rocket",
+        "image": "/images/speed-abstract.jpg",
+        "features": [
+          "Launch from 1 day",
+          "Ready proven solutions",
+          "Basic SEO",
+          "Responsive layout",
+          "Lead capture form",
+          "Fast loading speed"
+        ],
+        "price": "from $700",
+        "time": "1-3 days"
+      },
+      "seo": {
+        "title": "SEO-Optimized Websites",
+        "description": "Websites built according to search engine standards for faster indexing and better rankings.",
+        "iconKey": "search",
+        "image": "/images/service-media.jpg",
+        "features": [
+          "Semantic HTML structure",
+          "Schema.org markup",
+          "Performance optimization",
+          "Clean URLs and metadata",
+          "XML sitemap",
+          "Mobile-first responsiveness"
+        ],
+        "price": "from $800",
+        "time": "7-14 days"
+      }
+    }
+  },
+  "aboutPageFallback": {
+    "seoTitle": "About — UR Dev",
+    "seoDescription": "UR Dev — a team of professional web developers. 50+ projects, launch from 1 day, WOW design.",
+    "subtitle": "UR Dev - next generation web development",
+    "storyTitle": "Our story",
+    "valuesTitle": "Our values",
+    "teamTitle": "Team",
+    "storyParagraphs": [
+      "UR Dev started in 2020 as a small team of enthusiasts united by the idea of building next-generation websites. We saw that the market was full of template solutions while clients needed something unique.",
+      "In five years we have grown into a full-scale studio and launched over 50 projects of different complexity — from landing pages to large SaaS platforms. Our philosophy is simple: every website must be fast, beautiful, and effective.",
+      "Today UR Dev is a team of 8 professionals: designers, developers, SEO specialists, and project managers. We continue to grow and apply advanced technologies to every project."
+    ],
+    "values": [
+      {
+        "iconKey": "zap",
+        "title": "Speed",
+        "description": "We value our clients time and launch projects in record time without compromising quality."
+      },
+      {
+        "iconKey": "target",
+        "title": "Quality",
+        "description": "Every project goes through multi-level quality checks before launch. We deliver only work we are proud of."
+      },
+      {
+        "iconKey": "users",
+        "title": "Client Focus",
+        "description": "We do more than execute tasks — we dive into your business and suggest the best solutions."
+      },
+      {
+        "iconKey": "award",
+        "title": "Innovation",
+        "description": "We use modern technologies and follow trends so our websites stay one step ahead."
+      }
+    ],
+    "stats": [
+      {
+        "value": "50+",
+        "label": "Projects"
+      },
+      {
+        "value": "5",
+        "label": "Years on market"
+      },
+      {
+        "value": "8",
+        "label": "Specialists"
+      },
+      {
+        "value": "98%",
+        "label": "Satisfied clients"
+      }
+    ],
+    "team": [
+      {
+        "name": "Alexander",
+        "role": "CEO & Founder"
+      },
+      {
+        "name": "Maria",
+        "role": "Lead Designer"
+      },
+      {
+        "name": "Dmitry",
+        "role": "Tech Lead"
+      },
+      {
+        "name": "Elena",
+        "role": "Project Manager"
+      }
+    ]
+  }
+}
